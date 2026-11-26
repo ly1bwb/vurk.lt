@@ -35,6 +35,7 @@ layout: prose
 1. Nojus Žėkas LY8JA (nuo 2025 m.)
 1. Karolis Daniulis (nuo 2026 m.)
 1. Paulius Rimeikis LY3LB (nuo 2026 m.)
+1. Gytis Buknius (nuo 2026 m.)
 
 ## Buvę nariai
 
